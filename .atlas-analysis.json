@@ -1,0 +1,139 @@
+{
+  "projectType": "saas",
+  "projectName": "Horilla",
+  "projectDescription": "Horilla is a free and open source HRMS (Human Resource Management System) built on Django that streamlines HR processes including recruitment, attendance, leave, payroll, and more.",
+  "theme": "linden",
+  "primaryColor": "#a44032",
+  "lightColor": "#0c0b0b",
+  "darkColor": "#bfb3b0",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Getting Started",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": ["introduction", "features"]
+          },
+          {
+            "group": "Installation",
+            "pages": [
+              "installation/prerequisites",
+              "installation/local-setup",
+              "installation/docker",
+              "installation/configuration"
+            ]
+          },
+          {
+            "group": "Initial Setup",
+            "pages": [
+              "setup/database-initialization",
+              "setup/demo-data",
+              "setup/ldap-authentication",
+              "setup/microsoft-auth"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Modules",
+        "groups": [
+          {
+            "group": "Core HR",
+            "pages": [
+              "modules/employee-management",
+              "modules/recruitment",
+              "modules/onboarding",
+              "modules/offboarding"
+            ]
+          },
+          {
+            "group": "Time & Attendance",
+            "pages": [
+              "modules/attendance",
+              "modules/leave-management",
+              "modules/biometric"
+            ]
+          },
+          {
+            "group": "Compensation",
+            "pages": [
+              "modules/payroll",
+              "modules/assets"
+            ]
+          },
+          {
+            "group": "Performance & Support",
+            "pages": [
+              "modules/performance-management",
+              "modules/helpdesk"
+            ]
+          },
+          {
+            "group": "Automation & Tools",
+            "pages": [
+              "modules/automations",
+              "modules/geofencing",
+              "modules/face-detection"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api/overview",
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/employees",
+              "api/attendance",
+              "api/leave",
+              "api/payroll",
+              "api/assets",
+              "api/helpdesk"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Recruitment pipeline with candidate tracking",
+    "Employee management with profiles, documents, and policies",
+    "Attendance tracking with clock-in/out, biometric integration, and geofencing",
+    "Leave management with allocation, requests, and approvals",
+    "Payroll processing with contracts, payslips, allowances, and deductions",
+    "Performance Management System (PMS) with goal tracking",
+    "Onboarding and offboarding workflows",
+    "Helpdesk and ticket management",
+    "REST API with JWT authentication",
+    "LDAP and Microsoft OAuth2 integration",
+    "Face detection attendance",
+    "Automation engine for HR workflows"
+  ],
+  "publicApiSurface": [
+    "GET/POST /api/employees/",
+    "GET/PUT/DELETE /api/employees/<pk>/",
+    "GET/POST /api/attendance/",
+    "POST /api/clock-in/",
+    "POST /api/clock-out/",
+    "GET/POST /api/leave/user-request/",
+    "GET/POST /api/leave/leave-type/",
+    "GET/POST /api/leave/allocation-request/",
+    "GET/POST /api/payroll/contract/",
+    "GET/POST /api/payroll/payslip/",
+    "GET/POST /api/payroll/allowance",
+    "GET/POST /api/payroll/deduction",
+    "GET/POST /api/asset/",
+    "GET/POST /api/helpdesk/",
+    "POST /api/token/ (JWT token obtain)",
+    "POST /api/token/refresh/ (JWT token refresh)"
+  ]
+}
